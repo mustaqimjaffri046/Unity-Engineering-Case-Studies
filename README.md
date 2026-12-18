@@ -25,6 +25,11 @@ Each case study covers the problem, how it was investigated, the architecture, t
 | [One city, one traffic: sharing single-player traffic AI across phones](case-studies/multiplayer-networking/shared-traffic-ai-host-simulated/README.md) | The AutoVerse | 12 bytes per car; traffic survives the host leaving |
 | [Four players, one car: race-free seat arbitration in Photon Fusion Shared Mode](case-studies/multiplayer-networking/shared-car-seats-fusion-shared-mode/README.md) | The AutoVerse | No double-booked seats and no lost requests, tested on 3 phones |
 
+### XR and mixed reality
+| Case study | Project | Result |
+|---|---|---|
+| [From Revit to Meta Quest: streaming house models into mixed reality and placing them reliably](case-studies/xr-mixed-reality/revit-to-quest-house-placement/README.md) | DEZNAR (Sahar Home Design) | New houses go from Revit to the headset with no app build; door-aligned, floor-grounded placement |
+
 ## Topics
 Unity 6 · C# · Addressables · Unity Cloud Content Delivery · AssetBundles · runtime glTF · Android build optimisation · live ops · Photon Fusion · Meta Quest / XR
 
