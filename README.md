@@ -29,6 +29,7 @@ Each case study covers the problem, how it was investigated, the architecture, t
 | Case study | Project | Result |
 |---|---|---|
 | [From Revit to Meta Quest: streaming house models into mixed reality and placing them reliably](case-studies/xr-mixed-reality/revit-to-quest-house-placement/README.md) | DEZNAR (Sahar Home Design) | New houses go from Revit to the headset with no app build; door-aligned, floor-grounded placement |
+| [Two-hand pinch scaling on Meta Quest that ignores hand-tracking noise](case-studies/xr-mixed-reality/two-hand-pinch-scaling/README.md) | DEZNAR (Sahar Home Design) | 0.25×–4× resize from a floor pivot; release frames and tracking glitches ignored |
 
 ## Topics
 Unity 6 · C# · Addressables · Unity Cloud Content Delivery · AssetBundles · runtime glTF · Android build optimisation · live ops · Photon Fusion · Meta Quest / XR
