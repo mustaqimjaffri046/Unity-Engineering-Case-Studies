@@ -22,6 +22,7 @@ Each case study covers the problem, how it was investigated, the architecture, t
 | Case study | Project | Result |
 |---|---|---|
 | [Adding Photon Fusion multiplayer to a finished single-player game without rewriting it](case-studies/multiplayer-networking/multiplayer-retrofit-adapter-layer/README.md) | The AutoVerse | 16 game scripts touched (about 31 lines); character and car packages unmodified |
+| [One city, one traffic: sharing single-player traffic AI across phones](case-studies/multiplayer-networking/shared-traffic-ai-host-simulated/README.md) | The AutoVerse | 12 bytes per car; traffic survives the host leaving |
 | [Four players, one car: race-free seat arbitration in Photon Fusion Shared Mode](case-studies/multiplayer-networking/shared-car-seats-fusion-shared-mode/README.md) | The AutoVerse | No double-booked seats and no lost requests, tested on 3 phones |
 
 ## Topics
