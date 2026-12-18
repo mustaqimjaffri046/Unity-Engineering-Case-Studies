@@ -18,6 +18,11 @@ Each case study covers the problem, how it was investigated, the architecture, t
 |---|---|---|
 | [An offline-first, tamper-safe live-content pipeline for a Unity game](case-studies/live-ops-and-remote-content/offline-first-live-content/README.md) | The AutoVerse | Content, branding and missions change in production with no new app build |
 
+### Multiplayer networking
+| Case study | Project | Result |
+|---|---|---|
+| [Four players, one car: race-free seat arbitration in Photon Fusion Shared Mode](case-studies/multiplayer-networking/shared-car-seats-fusion-shared-mode/README.md) | The AutoVerse | No double-booked seats and no lost requests, tested on 3 phones |
+
 ## Topics
 Unity 6 · C# · Addressables · Unity Cloud Content Delivery · AssetBundles · runtime glTF · Android build optimisation · live ops · Photon Fusion · Meta Quest / XR
 
